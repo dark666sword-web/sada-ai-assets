@@ -1,0 +1,12 @@
+{
+  "name": "SADA AI | صَدى",
+  "short_name": "SADA AI",
+  "description": "Your Voice. Your Words.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020"
+}
